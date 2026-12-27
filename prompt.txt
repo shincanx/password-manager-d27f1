@@ -1,0 +1,1 @@
+Build a small Python program for the make.fun bounty u-jackxyz72-forgot-your-password-again-the-one-line-99715355 that writes one funny excuse line for forgetting a password again, with one believable personal detail, at most 140 characters, to entry.txt in MAKEFUN_OUTPUT_DIR.
